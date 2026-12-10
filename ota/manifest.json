@@ -1,0 +1,15 @@
+{
+  "schema": 2,
+  "appVersion": "*",
+  "minAppVersion": "11.0.0",
+  "revision": 1,
+  "changes": "- Исправлено наложение/вылезание времени сообщения за пределы пузыря при отображении значка удалённого сообщения (корзина) и E2EE-шифрования (замок)\n- Улучшены отступы времени, галочек и замка в обычных и медиа-сообщениях",
+  "dexPatches": [
+    {
+      "fileName": "okak_time_fix.dex",
+      "url": "https://raw.githubusercontent.com/deniszs228/OkakGram/main/ota/okak_time_fix.dex",
+      "sha256": "5555a86c144d1179daac28e9bc9bed9c342bfb09f41df03e4734ce4272270e29",
+      "enabled": true
+    }
+  ]
+}
